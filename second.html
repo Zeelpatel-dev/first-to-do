@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>React in one HTML (JSX + Babel)</title>
+</head>
+<body>
+  <div id="root"></div>
+  
+
+  <!-- React & ReactDOM (development builds) -->
+  <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+
+  <!-- Babel (for JSX in the browser) - development only -->
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+  <!-- Your React code in JSX -->
+  <script type="text/babel">
+    const { useState } = React;
+
+    function App() {
+      const [count, setCount] = useState(0);
+
+      return (
+        <div style={{ fontFamily: 'system-ui, sans-serif', padding: 20 ,border:"1px solid black" }}>
+          <h1>React in one HTML file (JSX)</h1>
+          <p>Counter: <strong>{count}</strong></p>
+          <button onClick={() => setCount(c => c + 1)}>Increment</button>
+        </div>
+      );
+    }
+
+    // React 18 mount
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<App />);
+  </script>
+</body>
+</html>

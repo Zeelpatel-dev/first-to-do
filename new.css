@@ -1,0 +1,144 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    background-color: rgb(213, 218, 223);
+}
+.div1{
+    background-color:#292323;
+    height:200px;
+    text-align:center;
+    padding-top:80px;
+   
+   }
+.div1 h1{
+    color:aliceblue;
+    background-color:#292323;
+    font-family:Arial, Helvetica, sans-serif;
+    
+}
+.div1 p{
+    color:black;
+    margin-top:2px;
+    background-color:#292323;
+   
+}
+.div1 i{
+     border: 1px solid black;
+    border-radius: 5px;
+}
+.div2{
+    height:300px;
+    background-color: aliceblue;
+    margin:20px 100px 30px ;
+    text-align: center;
+    padding-top:60px;
+    border-radius: 20px;
+    
+}
+.div2 h1{
+    background-color: aliceblue;
+    font-weight:bold;
+    font-family:Arial, Helvetica, sans-serif;
+}
+.div2 p{
+    background-color: aliceblue;
+    font-size: 17px;
+    
+
+}
+.div3{
+    height:300px;
+    background-color: rgb(186, 210, 238);
+    text-align: center;
+    padding-top: 20px;
+     margin-left: 100px;
+     margin-right: 100px;
+     border-radius: 20px;
+}
+
+
+.div3 h1{
+    
+     background-color: rgb(186, 210, 238);
+     font-family:Arial, Helvetica, sans-serif;
+}
+.div3 p{
+     background-color: rgb(213, 218, 223);
+     width:500px;
+     margin:4px auto;
+     padding:10px;
+     border-radius: 4px;
+}
+.div4{
+    background-color: rgb(221, 201, 173);
+    height: 300px;
+    margin:30px 100px 20px 100px;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 40px;
+
+}
+.div4 h1{
+    background-color: rgb(221, 201, 173);
+    font-family:Arial, Helvetica, sans-serif;
+}
+.div4 p{
+    
+    width:500px;
+    margin:5px auto;
+    padding: 10px 0 10px 0;
+    background-color: rgb(213, 218, 223);
+    border-radius: 4px;
+    
+}
+.div5{
+    background-color:plum;
+    height: 300px;
+    margin:30px 100px 20px 100px;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 40px;
+
+}
+.div5 h1{
+    background-color:plum;
+   font-family:Arial, Helvetica, sans-serif;
+
+}
+.div5 p{
+    background-color: rgb(221, 201, 173);
+    width:500px;
+    margin:5px auto;
+    padding: 10px 0 10px 0;
+    background-color: rgb(213, 218, 223);
+    border-radius: 4px;
+    
+}
+.div6{
+    background-color:rgb(104, 179, 154);
+    height: 300px;
+    margin:30px 100px 20px 100px;
+    text-align: center;
+    border-radius: 20px;
+    padding-top: 40px;
+
+}
+.div6 h1{
+    background-color:rgb(104, 179, 154);
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+.div6 p{
+    
+    width:500px;
+    margin:5px auto;
+    padding: 10px 0 10px 0;
+    background-color: rgb(213, 218, 223);
+    border-radius: 4px;
+    
+}
+    
+    
+    
+    
